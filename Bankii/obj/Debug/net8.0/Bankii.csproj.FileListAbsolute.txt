@@ -1,0 +1,14 @@
+C:\Users\Frozena\source\repos\Bankii\Bankii\bin\Debug\net8.0\Bankii.exe
+C:\Users\Frozena\source\repos\Bankii\Bankii\bin\Debug\net8.0\Bankii.deps.json
+C:\Users\Frozena\source\repos\Bankii\Bankii\bin\Debug\net8.0\Bankii.runtimeconfig.json
+C:\Users\Frozena\source\repos\Bankii\Bankii\bin\Debug\net8.0\Bankii.dll
+C:\Users\Frozena\source\repos\Bankii\Bankii\bin\Debug\net8.0\Bankii.pdb
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\Bankii.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\Bankii.AssemblyInfoInputs.cache
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\Bankii.AssemblyInfo.cs
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\Bankii.csproj.CoreCompileInputs.cache
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\Bankii.dll
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\refint\Bankii.dll
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\Bankii.pdb
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\Bankii.genruntimeconfig.cache
+C:\Users\Frozena\source\repos\Bankii\Bankii\obj\Debug\net8.0\ref\Bankii.dll
